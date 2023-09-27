@@ -1,1 +1,3 @@
-Welcome to the Mecatronica-2023-2024 wiki!
+# Mecatronica 2022-2023
+
+Repositorio personal para las prácticas de la asignatura.
