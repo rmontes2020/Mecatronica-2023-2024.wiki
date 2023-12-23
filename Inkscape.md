@@ -16,12 +16,12 @@ Dos rectangulos verticales que simulan los ojos.
 Por ultimo dibujamos la nariz y la boca
 ![](https://github.com/rmontes2020/Mecatronica-2023-2024/blob/f374a1ba368a6b0d108bd39026717bc6b942ce47/Captura%20desde%202023-12-23%2013-50-24.png)
 
-### Cuerpo
+## Cuerpo
 Para crear el cuerpo, es decir, el cuello, el torax y los hombros, utilizamos el color azul y cuatro rectangulos. Uno vertical mas pequeño para el cuello, otro mas grande para el torax y por ultimo dos pequeños para los hombros.
 ![](https://github.com/rmontes2020/Mecatronica-2023-2024/blob/f374a1ba368a6b0d108bd39026717bc6b942ce47/Captura%20desde%202023-12-23%2013-51-12.png)
 ![](https://github.com/rmontes2020/Mecatronica-2023-2024/blob/f374a1ba368a6b0d108bd39026717bc6b942ce47/Captura%20desde%202023-12-23%2013-51-38.png)
 
-### Extremidades
+## Extremidades
 Para crear los brazos y las piernas hemos utilizado el color gris. Utilizando un total de 5 rectangulos.
 ![](https://github.com/rmontes2020/Mecatronica-2023-2024/blob/f374a1ba368a6b0d108bd39026717bc6b942ce47/Captura%20desde%202023-12-23%2013-52-58.png)
 
