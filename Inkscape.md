@@ -8,4 +8,5 @@ Vamos a realizarlo mediante la utilizacion de rectangulos, como hemos visto en e
 La cabeza se divide en partes, por un lado la zona zona de arriba, con los ojos y la nariz, y por otro lado la parte de la boca.
 
 #### Parte de arriba
-Un rectangulo vertical a,arillo.
+Un rectangulo vertical amarillo.
+[](https://github.com/rmontes2020/Mecatronica-2023-2024/blob/f374a1ba368a6b0d108bd39026717bc6b942ce47/Captura%20desde%202023-12-23%2013-47-14.png)
