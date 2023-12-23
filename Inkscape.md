@@ -1,1 +1,1 @@
-Aqui ira inkscape
+Vamos a realizar la sesion de laboratorio 1. Aprenderemos a usar *inkspace*
