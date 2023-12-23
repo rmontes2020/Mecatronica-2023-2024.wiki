@@ -9,4 +9,5 @@ La cabeza se divide en partes, por un lado la zona zona de arriba, con los ojos 
 
 #### Parte de arriba
 Un rectangulo vertical amarillo.
-[](https://github.com/rmontes2020/Mecatronica-2023-2024/blob/f374a1ba368a6b0d108bd39026717bc6b942ce47/Captura%20desde%202023-12-23%2013-47-14.png)
+![](https://github.com/rmontes2020/Mecatronica-2023-2024/blob/f374a1ba368a6b0d108bd39026717bc6b942ce47/Captura%20desde%202023-12-23%2013-47-14.png)
+![](https://github.com/rmontes2020/Mecatronica-2023-2024/blob/main/Logo_URJC.png?raw=true)
