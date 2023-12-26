@@ -1,0 +1,1 @@
+Para aprender a utilizar FreeCad, hemos diseñado todas las piezas para el proyecto de final de la asignatura en este programa
