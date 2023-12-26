@@ -5,6 +5,11 @@ Para pasar del movimiento Rotacional que tiene el motor a uno lateral y lineal e
 
 ## Piñón - Cremallera
 Este movimiento consta de un engranaje circular y uno lineal (cremallera). el movimiento del engranaje circular se transforma en movimiento lineal de la cremallera. El motor va a estar unido a el engranaje circular y va a estar en la garra, por lo que el el engranaje circular será el que se mueva junto a la garra mientras la cremallera se queda quieta sujeta a la plataforma móvil. Para crear las piezas y que encajen hay que poner que tengan el mismo módulo. 
+![](https://github.com/rmontes2020/Mecatronica-2023-2024/blob/475725322909809d6531e7ef783dd685723c01e5/Screenshot%20from%202023-12-26%2014-01-58.png)
 
 ## Sujeción del piñón-cremallera
 Para que el engranaje circular se mueva correctamente por la cremallera, es necesario crearle un carril para que no tenga libertad de moverse a otro lado. Por ello he creado dos piezas que limitan el movimiento de el engranaje . Estas piezas están sujetas entre si y a la plataforma móvil por LEGO.
+
+![](https://github.com/rmontes2020/Mecatronica-2023-2024/blob/475725322909809d6531e7ef783dd685723c01e5/Screenshot%20from%202023-12-26%2014-05-49.png)
+![](https://github.com/rmontes2020/Mecatronica-2023-2024/blob/475725322909809d6531e7ef783dd685723c01e5/Screenshot%20from%202023-12-26%2014-07-32.png)
+![](https://github.com/rmontes2020/Mecatronica-2023-2024/blob/475725322909809d6531e7ef783dd685723c01e5/Screenshot%20from%202023-12-26%2014-11-51.png)
